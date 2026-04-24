@@ -1,2 +1,0 @@
-print("Welcome to database-crud-operations")
-print("This is the main program file.")
